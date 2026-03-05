@@ -1,0 +1,45 @@
+{
+  "fixedCosts": {
+    "alquiler": 2500,
+    "nominas": 8500,
+    "servicios": 900,
+    "otros": 600
+  },
+  "variableCosts": {
+    "foodCostPct": 32,
+    "comisionesPct": 4,
+    "energiaPct": 3,
+    "otrosPct": 2
+  },
+  "operationalData": {
+    "asientos": 60,
+    "ticketPromedio": 22,
+    "horasAperturaDia": 12,
+    "diasOperacionMes": 30,
+    "margenBeneficioDeseadoPct": 12
+  },
+  "shiftTemplates": [
+    {
+      "id": "turno-manana",
+      "nombre": "Mañana",
+      "horas": 6
+    },
+    {
+      "id": "turno-cena",
+      "nombre": "Cena",
+      "horas": 5
+    }
+  ],
+  "salesEntries": [
+    {
+      "id": "entry-1",
+      "fecha": "2026-03-04",
+      "modo": "turno",
+      "operadorNombre": "Ana López",
+      "turnoId": "turno-cena",
+      "turnoNombre": "Cena",
+      "horasOperadas": 6,
+      "ventaReal": 1450
+    }
+  ]
+}
