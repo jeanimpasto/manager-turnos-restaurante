@@ -7,7 +7,9 @@
   },
   "variableCosts": {
     "foodCostPct": 32,
-    "comisionesPct": 4,
+    "comisionTarjetaPct": 2,
+    "comisionUberPct": 18,
+    "comisionGlovoPct": 20,
     "energiaPct": 3,
     "otrosPct": 2
   },
@@ -39,6 +41,12 @@
       "turnoId": "turno-cena",
       "turnoNombre": "Cena",
       "horasOperadas": 6,
+       "ventasTurno": {
+         "efectivo": 400,
+         "tarjeta": 600,
+         "uber": 300,
+         "glovo": 200
+       },
       "ventaReal": 1450
     }
   ]

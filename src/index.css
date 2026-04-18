@@ -21,4 +21,179 @@ body {
   min-width: 320px;
   background: #f8fafc;
   color: #0f172a;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+html.dark body {
+  background: #020617;
+  color: #e2e8f0;
+}
+
+@keyframes subtle-float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes soft-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.22);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(34, 211, 238, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 211, 238, 0);
+  }
+}
+
+.micro-lift {
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.micro-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.16);
+}
+
+.status-pulse {
+  animation: soft-pulse 2.2s infinite;
+}
+
+.subtle-float {
+  animation: subtle-float 3.5s ease-in-out infinite;
+}
+
+.btn-modern {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(125, 211, 252, 0.35);
+  background: linear-gradient(135deg, #0891b2 0%, #4f46e5 100%);
+  color: #f8fafc;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+  box-shadow: 0 8px 18px rgba(6, 182, 212, 0.24);
+}
+
+.btn-modern:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 10px 22px rgba(79, 70, 229, 0.28);
+}
+
+.btn-modern:active {
+  transform: scale(0.98);
+}
+
+.btn-modern:focus-visible {
+  outline: 2px solid rgba(125, 211, 252, 0.85);
+  outline-offset: 2px;
+}
+
+.btn-modern-soft {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e2e8f0;
+  font-weight: 500;
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+  backdrop-filter: blur(8px);
+}
+
+.btn-modern-soft:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(125, 211, 252, 0.45);
+}
+
+.btn-danger-soft {
+  border: 1px solid rgba(251, 113, 133, 0.45);
+  background: rgba(255, 241, 242, 0.9);
+  color: #be123c;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.btn-danger-soft:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 228, 230, 1);
+}
+
+html.dark .btn-danger-soft {
+  border-color: rgba(244, 63, 94, 0.45);
+  background: rgba(127, 29, 29, 0.18);
+  color: #fda4af;
+}
+
+html.dark .btn-danger-soft:hover {
+  background: rgba(127, 29, 29, 0.3);
+}
+
+.recharts-cartesian-grid line {
+  stroke: #cbd5e1;
+}
+
+.recharts-text.recharts-cartesian-axis-tick-value {
+  fill: #475569;
+}
+
+.recharts-legend-item-text {
+  color: #475569 !important;
+}
+
+.recharts-default-tooltip {
+  border: 1px solid #e2e8f0 !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12) !important;
+}
+
+.recharts-default-tooltip .recharts-tooltip-label,
+.recharts-default-tooltip .recharts-tooltip-item {
+  color: #0f172a !important;
+}
+
+html.dark .recharts-cartesian-grid line {
+  stroke: #334155;
+}
+
+html.dark .recharts-text.recharts-cartesian-axis-tick-value {
+  fill: #94a3b8;
+}
+
+html.dark .recharts-legend-item-text {
+  color: #cbd5e1 !important;
+}
+
+html.dark .recharts-default-tooltip {
+  border: 1px solid #334155 !important;
+  background: rgba(15, 23, 42, 0.96) !important;
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.55) !important;
+}
+
+html.dark .recharts-default-tooltip .recharts-tooltip-label,
+html.dark .recharts-default-tooltip .recharts-tooltip-item {
+  color: #e2e8f0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
